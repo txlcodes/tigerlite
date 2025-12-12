@@ -1,0 +1,24 @@
+{
+  "name": "tigerlite",
+  "version": "1.0.0",
+  "description": "A Minimal Storage Engine Inspired by WiredTiger",
+  "main": "engine.js",
+  "type": "module",
+  "scripts": {
+    "start": "node cli.js",
+    "demo": "node demo.js",
+    "benchmark": "node benchmark.js",
+    "example": "node example.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "database",
+    "storage-engine",
+    "btree",
+    "wiredtiger"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {}
+}
+
